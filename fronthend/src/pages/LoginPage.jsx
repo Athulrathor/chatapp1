@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   Eye,
@@ -61,11 +60,9 @@ const LoginPage = () => {
 
   return (
     <main className="grid min-h-[100dvh] grid-cols-1 lg:grid-cols-2">
-
       {/* Login form */}
-      <section className="flex min-w-0 items-center justify-center px-4 py-10 sm:px-8 lg:px-10">
+      <section className="flex min-w-0 items-center justify-center bg-base-200 px-4 py-10 sm:px-8 lg:px-10">
         <div className="w-full max-w-md space-y-7">
-
           {/* Header */}
           <div className="text-center">
             <div className="mx-auto flex size-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -82,7 +79,6 @@ const LoginPage = () => {
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-5">
-
             {/* Email */}
             <div className="space-y-2">
               <label htmlFor="email" className="text-sm font-medium">
@@ -141,11 +137,7 @@ const LoginPage = () => {
                   aria-label={showPassword ? "Hide password" : "Show password"}
                   className="absolute right-3 top-1/2 -translate-y-1/2 text-base-content/50 transition hover:text-base-content"
                 >
-                  {showPassword ? (
-                    <EyeOff size={19} />
-                  ) : (
-                    <Eye size={19} />
-                  )}
+                  {showPassword ? <EyeOff size={19} /> : <Eye size={19} />}
                 </button>
               </div>
             </div>
@@ -181,10 +173,12 @@ const LoginPage = () => {
       </section>
 
       {/* Right side illustration */}
-      <AuthImagePattern
-        title="Welcome back"
-        subtitle="Reconnect with your friends and catch up on your conversations."
-      />
+      <div className="flex min-w-0 items-center justify-center bg-base-200">
+        <AuthImagePattern
+          title="Welcome back"
+          subtitle="Reconnect with your friends and catch up on your conversations."
+        />
+      </div>
     </main>
   );
 };
