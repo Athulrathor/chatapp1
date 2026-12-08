@@ -4,7 +4,7 @@ import { MessageCircle, Users, ShieldCheck } from "lucide-react";
 
 const AuthImagePattern = ({ title, subtitle }) => {
   return (
-    <aside className="relative hidden min-w-0 overflow-hidden lg:flex lg:items-center lg:justify-center">
+    <aside className="relative hidden min-w-0 overflow-hidden bg-base-200 lg:flex lg:items-center lg:justify-center">
       {/* Background decoration */}
       <div className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-primary/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-24 -left-24 size-80 rounded-full bg-secondary/10 blur-3xl" />
