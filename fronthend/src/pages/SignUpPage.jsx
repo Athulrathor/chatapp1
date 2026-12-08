@@ -123,11 +123,9 @@ const SignUpPage = () => {
 
   return (
     <main className="grid min-h-[100dvh] grid-cols-1 lg:grid-cols-2">
-
       {/* Signup form */}
-      <section className="flex min-w-0 items-center justify-center px-4 py-10 sm:px-8 lg:px-10">
+      <section className="flex min-w-0 items-center justify-center bg-base-200 px-4 py-10 sm:px-8 lg:px-10">
         <div className="w-full max-w-md space-y-7">
-
           {/* Header */}
           <div className="text-center">
             <div className="mx-auto flex size-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -144,7 +142,6 @@ const SignUpPage = () => {
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-5">
-
             {/* Profile picture */}
             <div className="space-y-3">
               <label className="text-sm font-medium">
@@ -332,10 +329,12 @@ const SignUpPage = () => {
       </section>
 
       {/* Right side illustration */}
-      <AuthImagePattern
-        title="Join our community"
-        subtitle="Connect with friends, share moments, and stay connected with your loved ones."
-      />
+      <div className="flex min-w-0 items-center justify-center bg-base-200">
+        <AuthImagePattern
+          title="Join our community"
+          subtitle="Connect with friends, share moments, and stay connected with your loved ones."
+        />
+      </div>
     </main>
   );
 };
