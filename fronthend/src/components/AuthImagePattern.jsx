@@ -1,17 +1,15 @@
-
 /* eslint-disable react/prop-types */
 
 import { MessageCircle, Users, ShieldCheck } from "lucide-react";
 
 const AuthImagePattern = ({ title, subtitle }) => {
   return (
-    <aside className="relative hidden min-w-0 overflow-hidden bg-base-200 lg:flex lg:items-center lg:justify-center">
+    <aside className="relative hidden min-w-0 overflow-hidden lg:flex lg:items-center lg:justify-center">
       {/* Background decoration */}
       <div className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-primary/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-24 -left-24 size-80 rounded-full bg-secondary/10 blur-3xl" />
 
       <div className="relative z-10 mx-auto w-full max-w-lg px-10 py-16 text-center xl:px-14">
-
         {/* Illustration grid */}
         <div className="mx-auto mb-10 grid max-w-[340px] grid-cols-3 gap-4">
           {Array.from({ length: 9 }).map((_, index) => (
